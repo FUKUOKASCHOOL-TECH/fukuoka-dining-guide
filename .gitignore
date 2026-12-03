@@ -1,0 +1,9 @@
+node_modules/
+dist/
+cdk.out/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+api/eval/results/
+coverage/

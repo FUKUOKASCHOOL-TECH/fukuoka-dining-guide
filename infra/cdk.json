@@ -1,0 +1,10 @@
+{
+  "app": "npx tsx bin/app.ts",
+  "context": {
+    "allowedOrigins": "http://localhost:5173",
+    "bedrockModelId": "apac.amazon.nova-micro-v1:0",
+    "aiEnabled": "true",
+    "dailyAskAlarmThreshold": 500,
+    "alertEmail": ""
+  }
+}

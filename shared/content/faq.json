@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-03",
+  "sources": {
+    "jnto-etiquette": {
+      "label": "JNTO「Japanese Customs and Etiquette」",
+      "url": "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+    },
+    "jta-manner-video": {
+      "label": "観光庁「訪日外国人旅行者向けマナー啓発動画」",
+      "url": "https://www.mlit.go.jp/kankocho/seisaku_seido/kihonkeikaku/jizoku_kankochi/jizokukano_taisei/torikumi/manner_doga.html"
+    },
+    "jta-travel-etiquette": {
+      "label": "観光庁「未来のための旅のエチケット」",
+      "url": "https://www.mlit.go.jp/kankocho/news08_00019.html"
+    },
+    "jta-food-manual": {
+      "label": "観光庁「多様な食文化・食習慣を有する外国人客への対応マニュアル」",
+      "url": "https://www.mlit.go.jp/kankocho/shisaku/sangyou/taiou_manual.html"
+    },
+    "hokkaido-manual": {
+      "label": "北海道運輸局「外国人観光客ひとり歩き受入マニュアル」D-5 飲食店",
+      "url": "https://wwwtb.mlit.go.jp/hokkaido/content/000173043.pdf"
+    },
+    "mhlw-smoking": {
+      "label": "厚生労働省「なくそう！望まない受動喫煙。」改正法のポイント",
+      "url": "https://jyudokitsuen.mhlw.go.jp/point/"
+    },
+    "fukuoka-pref-manga": {
+      "label": "福岡県「インバウンド向けマナーマンガ」",
+      "url": "https://www.pref.fukuoka.lg.jp/contents/manner-manga.html"
+    }
+  },
+  "faqs": [
+    {
+      "id": "before-queue",
+      "category": "restaurant",
+      "scene": "before",
+      "storeSpecific": true,
+      "title": {
+        "ja": "店の前に行列があるときは？",
+        "ko": "가게 앞에 줄이 있을 때는?",
+        "zh-TW": "店門口有人排隊時該怎麼做？",
+        "en": "What should I do if there is a line outside?"
+      },
+      "body": {
+        "ja": "列の最後尾に並び、順番を待つのが一般的です。店頭に名前を書く用紙や受付機がある店もあります。待ち方や呼び出し方法は店ごとに異なるため、店頭の表示やスタッフに確認してください。",
+        "ko": "줄의 맨 뒤에 서서 차례를 기다리는 것이 일반적입니다. 가게 앞에 이름을 적는 종이나 접수기가 있는 곳도 있습니다. 대기 방법과 호출 방법은 가게마다 다르므로 가게 앞 안내나 직원에게 확인해 주세요.",
+        "zh-TW": "一般是排到隊伍最後面依序等候。有些店門口會放登記姓名的紙張或取號機。等候與叫號方式各店不同，請確認店門口的告示或詢問店員。",
+        "en": "In general, join the end of the line and wait your turn. Some restaurants have a sheet to write your name on or a ticket machine at the entrance. How you wait and how you are called differ by restaurant, so check the signs at the entrance or ask the staff."
+      },
+      "staffPhrase": {
+        "ja": "どのくらい待ちますか？",
+        "ko": "얼마나 기다려야 하나요?",
+        "zh-TW": "大概要等多久？",
+        "en": "About how long is the wait?"
+      },
+      "aiHint": "Queueing or waiting outside a restaurant, waiting list, name sheet, how long to wait",
+      "keywords": {
+        "ja": ["行列", "並ぶ", "待つ", "待ち時間", "順番", "記入"],
+        "ko": ["줄", "대기", "기다", "웨이팅", "순서"],
+        "zh-TW": ["排隊", "等候", "等多久", "候位", "順序"],
+        "en": ["line", "queue", "wait", "waiting"]
+      },
+      "sourceIds": ["jnto-etiquette"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "before-entering",
+      "category": "restaurant",
+      "scene": "before",
+      "storeSpecific": true,
+      "title": {
+        "ja": "店に入ったらどうすればいい？",
+        "ko": "가게에 들어가면 어떻게 해야 하나요?",
+        "zh-TW": "進店後該怎麼做？",
+        "en": "What do I do when I enter a restaurant?"
+      },
+      "body": {
+        "ja": "入口でスタッフに人数を伝え、席に案内されるのを待つのが一般的です。指で人数を示しても伝わります。空いている席に自由に座る店や、予約が必要な店もあるため、迷ったらスタッフに確認してください。",
+        "ko": "입구에서 직원에게 인원수를 말하고 자리로 안내받을 때까지 기다리는 것이 일반적입니다. 손가락으로 인원수를 보여 줘도 됩니다. 빈자리에 자유롭게 앉는 가게나 예약이 필요한 가게도 있으니 헷갈리면 직원에게 확인해 주세요.",
+        "zh-TW": "一般是在門口告訴店員人數，等候帶位。用手指比出人數也可以。也有可自由入座或需要預約的店，不確定時請詢問店員。",
+        "en": "Usually you tell the staff at the entrance how many people are in your group and wait to be shown to a table. Showing the number with your fingers works too. Some places let you sit anywhere and some require a reservation, so ask the staff if you are unsure."
+      },
+      "staffPhrase": {
+        "ja": "予約していません。入れますか？",
+        "ko": "예약하지 않았습니다. 들어갈 수 있나요?",
+        "zh-TW": "我們沒有預約，可以進去嗎？",
+        "en": "We don't have a reservation. Can we come in?"
+      },
+      "aiHint": "Entering a restaurant, telling number of people, being seated, reservation, can I sit anywhere",
+      "keywords": {
+        "ja": ["入店", "人数", "席", "座る", "予約", "案内"],
+        "ko": ["입장", "인원", "자리", "앉", "예약", "들어가"],
+        "zh-TW": ["進店", "人數", "座位", "入座", "預約", "帶位"],
+        "en": ["enter", "seat", "sit", "table", "reservation", "people", "party"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "before-smoking",
+      "category": "restaurant",
+      "scene": "before",
+      "storeSpecific": true,
+      "title": {
+        "ja": "店内でたばこは吸える？",
+        "ko": "가게 안에서 담배를 피울 수 있나요?",
+        "zh-TW": "店內可以抽菸嗎？",
+        "en": "Can I smoke inside the restaurant?"
+      },
+      "body": {
+        "ja": "日本では2020年4月から、飲食店は原則として屋内禁煙です。喫煙室がある店や、条件により喫煙できる店もあり、その場合は入口などに標識があります。20歳未満は喫煙エリアに入れません。吸える場所はスタッフに確認してください。",
+        "ko": "일본에서는 2020년 4월부터 음식점이 원칙적으로 실내 금연입니다. 흡연실이 있거나 조건에 따라 흡연이 가능한 가게도 있으며, 그런 경우 입구 등에 표지가 있습니다. 20세 미만은 흡연 구역에 들어갈 수 없습니다. 흡연 가능한 곳은 직원에게 확인해 주세요.",
+        "zh-TW": "日本自2020年4月起，餐廳原則上室內禁菸。有些店設有吸菸室或依條件可吸菸，這類店會在入口等處張貼標示。未滿20歲者不得進入吸菸區。可吸菸的地方請詢問店員。",
+        "en": "Since April 2020, restaurants in Japan are in principle smoke-free indoors. Some have a smoking room or allow smoking under certain conditions, and these display a sign at the entrance. People under 20 may not enter smoking areas. Ask the staff where smoking is allowed."
+      },
+      "staffPhrase": {
+        "ja": "たばこを吸える場所はありますか？",
+        "ko": "담배를 피울 수 있는 곳이 있나요?",
+        "zh-TW": "請問有可以抽菸的地方嗎？",
+        "en": "Is there a place where I can smoke?"
+      },
+      "aiHint": "Smoking, cigarettes, vaping, smoking room, non-smoking rules in restaurants",
+      "keywords": {
+        "ja": ["たばこ", "タバコ", "喫煙", "禁煙", "吸える"],
+        "ko": ["담배", "흡연", "금연", "피울"],
+        "zh-TW": ["抽菸", "吸菸", "香菸", "禁菸", "菸"],
+        "en": ["smoke", "smoking", "cigarette", "vape"]
+      },
+      "sourceIds": ["mhlw-smoking"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "before-outside-food",
+      "category": "restaurant",
+      "scene": "before",
+      "storeSpecific": true,
+      "title": {
+        "ja": "食べ物や飲み物を持ち込んでもいい？",
+        "ko": "음식이나 음료를 가지고 들어가도 되나요?",
+        "zh-TW": "可以自帶食物或飲料嗎？",
+        "en": "Can I bring my own food or drinks?"
+      },
+      "body": {
+        "ja": "飲食店に外から食べ物や飲み物を持ち込むことは、断られる場合が多くあります。持ち込みできる店や、持ち込み料がかかる店もあります。持ち込みたい場合は、入店前にスタッフに確認してください。",
+        "ko": "음식점에 외부 음식이나 음료를 가지고 들어가는 것은 거절되는 경우가 많습니다. 반입이 가능하거나 반입료가 드는 가게도 있습니다. 가지고 들어가고 싶다면 입장 전에 직원에게 확인해 주세요.",
+        "zh-TW": "把外面的食物或飲料帶進餐廳，常會被婉拒。也有可以自帶或需收取自帶費的店。想自帶時，請在進店前詢問店員。",
+        "en": "Bringing outside food or drinks into a restaurant is often not allowed. Some places allow it, and some charge a fee for it. If you want to bring something, ask the staff before you go in."
+      },
+      "staffPhrase": {
+        "ja": "持ち込みはできますか？",
+        "ko": "외부 음식을 가지고 들어가도 되나요?",
+        "zh-TW": "可以自帶東西進來嗎？",
+        "en": "May I bring my own food or drink in?"
+      },
+      "aiHint": "Bringing outside food or drinks, corkage, eating own food inside the restaurant",
+      "keywords": {
+        "ja": ["持ち込み", "持込", "外の食べ物", "自分の飲み物"],
+        "ko": ["반입", "외부 음식", "가져온", "가지고"],
+        "zh-TW": ["自帶", "外食", "帶進", "外帶進"],
+        "en": ["bring", "outside food", "own food", "own drink", "corkage"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "ordering-otoshi",
+      "category": "restaurant",
+      "scene": "ordering",
+      "storeSpecific": true,
+      "title": {
+        "ja": "お通しとは？（頼んでいない小皿が出てきた）",
+        "ko": "오토시란? (주문하지 않은 작은 접시가 나왔어요)",
+        "zh-TW": "什麼是「お通し」？（送來了沒點的小菜）",
+        "en": "What is \"otoshi\"? (A small dish I didn't order)"
+      },
+      "body": {
+        "ja": "席に着いた後に提供される場合がある小皿料理などのことです。居酒屋などでは席料として料金がかかることがあります。内容・料金・対応は店舗ごとに異なるため、店内表示やスタッフに確認してください。",
+        "ko": "자리에 앉은 후 제공되는 경우가 있는 작은 접시 요리 등을 말합니다. 이자카야 등에서는 자릿세로 요금이 붙는 경우가 있습니다. 내용・요금・대응은 가게마다 다르므로 가게 안 안내나 직원에게 확인해 주세요.",
+        "zh-TW": "指入座後可能會送上的小碟料理等。在居酒屋等店家，可能會作為座位費收取費用。內容、費用與處理方式各店不同，請確認店內告示或詢問店員。",
+        "en": "It is a small dish that may be served after you are seated. At izakaya and similar places it is often charged as a table fee. What it is, how much it costs, and whether you can decline differ by restaurant, so check the signs or ask the staff."
+      },
+      "staffPhrase": {
+        "ja": "お通しはありますか？料金はいくらですか？",
+        "ko": "오토시가 있나요? 요금은 얼마인가요?",
+        "zh-TW": "請問有「お通し」嗎？費用是多少？",
+        "en": "Is there an otoshi (table charge dish)? How much is it?"
+      },
+      "aiHint": "Otoshi: small appetizer served without ordering at izakaya, usually charged as a table fee; unexpected dish or charge",
+      "keywords": {
+        "ja": ["お通し", "おとおし", "小皿", "頼んでいない", "突き出し"],
+        "ko": ["오토시", "작은 접시", "주문 안", "주문하지 않", "기본 안주"],
+        "zh-TW": ["お通し", "小菜", "沒點", "開胃菜", "前菜"],
+        "en": ["otoshi", "appetizer", "didn't order", "did not order", "small dish"]
+      },
+      "sourceIds": ["jnto-etiquette", "hokkaido-manual"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "ordering-ticket-machine",
+      "category": "restaurant",
+      "scene": "ordering",
+      "storeSpecific": true,
+      "title": {
+        "ja": "券売機（食券機）の使い方は？",
+        "ko": "식권 자판기 사용 방법은?",
+        "zh-TW": "餐券販賣機怎麼用？",
+        "en": "How do I use the meal ticket machine?"
+      },
+      "body": {
+        "ja": "ラーメン店などでは、入口付近の券売機で先に食券を買い、スタッフに渡すかカウンターに置く方式があります。お金を入れてから料理のボタンを押すのが一般的です。現金のみの機械もあります。分からないときはスタッフに確認してください。",
+        "ko": "라멘집 등에서는 입구 근처 자판기에서 먼저 식권을 사서 직원에게 건네거나 카운터에 올려 두는 방식이 있습니다. 돈을 넣은 후 메뉴 버튼을 누르는 것이 일반적입니다. 현금만 되는 기계도 있습니다. 모를 때는 직원에게 확인해 주세요.",
+        "zh-TW": "拉麵店等常在入口附近設有販賣機，先買餐券，再交給店員或放在吧台上。一般是先投錢再按下餐點按鈕。也有只收現金的機器。不清楚時請詢問店員。",
+        "en": "At ramen shops and similar places, you often buy a meal ticket from a machine near the entrance first, then hand it to the staff or place it on the counter. Usually you insert money and then press the button for your dish. Some machines take cash only. Ask the staff if you are unsure."
+      },
+      "staffPhrase": {
+        "ja": "券売機の使い方を教えてください。",
+        "ko": "식권 자판기 사용법을 알려 주세요.",
+        "zh-TW": "請教我怎麼使用餐券販賣機。",
+        "en": "Could you show me how to use the ticket machine?"
+      },
+      "aiHint": "Meal ticket vending machine (shokken) at entrance, how to buy and hand over ticket, cash-only machines",
+      "keywords": {
+        "ja": ["券売機", "食券", "食券機", "ボタン"],
+        "ko": ["식권", "자판기", "발권기", "키오스크"],
+        "zh-TW": ["餐券", "販賣機", "售票機", "食券"],
+        "en": ["ticket", "machine", "vending", "kiosk", "shokken"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "ordering-call-staff",
+      "category": "restaurant",
+      "scene": "ordering",
+      "storeSpecific": true,
+      "title": {
+        "ja": "注文したいとき、店員はどう呼ぶ？",
+        "ko": "주문하고 싶을 때 직원은 어떻게 부르나요?",
+        "zh-TW": "想點餐時要怎麼叫店員？",
+        "en": "How do I call the staff to order?"
+      },
+      "body": {
+        "ja": "テーブルの呼び出しボタンを押す、タブレットやQRコードで注文する、軽く手を挙げて「すみません」と声をかける、などの方法があります。注文方法は店ごとに異なるため、テーブルの案内を確認してください。",
+        "ko": "테이블의 호출 버튼을 누르거나, 태블릿이나 QR코드로 주문하거나, 손을 가볍게 들고 \"스미마센\"이라고 부르는 방법 등이 있습니다. 주문 방법은 가게마다 다르므로 테이블의 안내를 확인해 주세요.",
+        "zh-TW": "可以按桌上的服務鈴、用平板或QR碼點餐，或輕輕舉手說「すみません（不好意思）」。點餐方式各店不同，請確認桌上的說明。",
+        "en": "You can press the call button on the table, order with a tablet or QR code, or raise your hand slightly and say \"sumimasen\" (excuse me). Ordering methods differ by restaurant, so check the instructions on your table."
+      },
+      "staffPhrase": {
+        "ja": "すみません、注文をお願いします。",
+        "ko": "실례합니다, 주문할게요.",
+        "zh-TW": "不好意思，我要點餐。",
+        "en": "Excuse me, we'd like to order."
+      },
+      "aiHint": "How to order, calling the waiter, call button, tablet or QR ordering, saying sumimasen",
+      "keywords": {
+        "ja": ["注文", "呼ぶ", "呼び出し", "ボタン", "タブレット", "すみません"],
+        "ko": ["주문", "직원", "부르", "호출", "벨", "태블릿"],
+        "zh-TW": ["點餐", "叫店員", "服務鈴", "平板", "點菜"],
+        "en": ["order", "call", "waiter", "staff", "button", "tablet"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "ordering-minimum-order",
+      "category": "restaurant",
+      "scene": "ordering",
+      "storeSpecific": true,
+      "title": {
+        "ja": "1人1品・1ドリンクの注文が必要？",
+        "ko": "1인 1메뉴・1음료 주문이 필요한가요?",
+        "zh-TW": "需要每人點一道菜或一杯飲料嗎？",
+        "en": "Do I have to order one item or one drink per person?"
+      },
+      "body": {
+        "ja": "1人1品以上や1ドリンク以上の注文をお願いしている店があります。料理を複数人で分けて食べることはよくありますが、ルールは店ごとに異なるため、メニューの表示やスタッフに確認してください。",
+        "ko": "1인 1메뉴 이상이나 1음료 이상 주문을 부탁하는 가게가 있습니다. 요리를 여럿이 나눠 먹는 일은 흔하지만, 규칙은 가게마다 다르므로 메뉴의 안내나 직원에게 확인해 주세요.",
+        "zh-TW": "有些店會要求每人至少點一道菜或一杯飲料。多人分食料理很常見，但規定各店不同，請確認菜單上的說明或詢問店員。",
+        "en": "Some restaurants ask each person to order at least one dish or one drink. Sharing dishes is common, but the rules differ by restaurant, so check the menu or ask the staff."
+      },
+      "staffPhrase": {
+        "ja": "1人1品の注文が必要ですか？",
+        "ko": "1인당 1메뉴 주문해야 하나요?",
+        "zh-TW": "需要每人點一道嗎？",
+        "en": "Does each person need to order something?"
+      },
+      "aiHint": "Minimum order rule, one dish or one drink per person, sharing dishes",
+      "keywords": {
+        "ja": ["1人1品", "ワンドリンク", "最低注文", "シェア", "分ける"],
+        "ko": ["1인 1", "인당", "최소 주문", "나눠 먹", "음료 필수"],
+        "zh-TW": ["每人", "低消", "一人一", "分著吃", "共享"],
+        "en": ["per person", "minimum", "one drink", "share", "sharing"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "ordering-allergy",
+      "category": "restaurant",
+      "scene": "ordering",
+      "storeSpecific": true,
+      "title": {
+        "ja": "アレルギーや食べられない食材を伝えたい",
+        "ko": "알레르기나 못 먹는 식재료를 알리고 싶어요",
+        "zh-TW": "想告知過敏或不能吃的食材",
+        "en": "I want to tell them about allergies or foods I can't eat"
+      },
+      "body": {
+        "ja": "アレルギーや宗教・習慣で食べられない食材がある場合は、注文する前にスタッフに伝えてください。店がすべての材料を把握・対応できるとは限りません。材料の確認や対応の可否は、必ず店舗に確認してください。",
+        "ko": "알레르기나 종교・습관상 먹을 수 없는 식재료가 있다면 주문하기 전에 직원에게 알려 주세요. 가게가 모든 재료를 파악하거나 대응할 수 있는 것은 아닙니다. 재료 확인과 대응 가능 여부는 반드시 가게에 확인해 주세요.",
+        "zh-TW": "如有過敏，或因宗教、習慣不能吃的食材，請在點餐前告訴店員。店家不一定能掌握或處理所有食材。食材內容與能否配合，請務必向店家確認。",
+        "en": "If you have allergies or foods you cannot eat for religious or other reasons, tell the staff before you order. Restaurants cannot always know or adjust every ingredient. Always confirm the ingredients and what they can do with the restaurant."
+      },
+      "staffPhrase": {
+        "ja": "食べられない食材があります。この料理の材料を教えてください。",
+        "ko": "못 먹는 식재료가 있습니다. 이 요리의 재료를 알려 주세요.",
+        "zh-TW": "我有不能吃的食材。請告訴我這道菜的材料。",
+        "en": "There are ingredients I can't eat. Could you tell me what's in this dish?"
+      },
+      "aiHint": "Food allergies, dietary restrictions, halal, vegetarian, asking about ingredients",
+      "keywords": {
+        "ja": ["アレルギー", "食べられない", "材料", "ハラール", "ベジタリアン", "宗教"],
+        "ko": ["알레르기", "알러지", "못 먹", "재료", "할랄", "채식"],
+        "zh-TW": ["過敏", "不能吃", "食材", "清真", "素食", "宗教"],
+        "en": ["allergy", "allergic", "ingredient", "halal", "vegetarian", "vegan", "can't eat"]
+      },
+      "sourceIds": ["jta-food-manual"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "during-noodles",
+      "category": "restaurant",
+      "scene": "during",
+      "storeSpecific": false,
+      "title": {
+        "ja": "ラーメンは音を立てて食べるもの？",
+        "ko": "라멘은 소리를 내며 먹어야 하나요?",
+        "zh-TW": "吃拉麵要發出聲音嗎？",
+        "en": "Should I slurp my ramen?"
+      },
+      "body": {
+        "ja": "日本では、ラーメンやそばなどの麺をすすって食べる人が多く、一般的に失礼とは考えられていません。ただし、音を立てなくても問題ありません。自分が食べやすい方法で食べてください。",
+        "ko": "일본에서는 라멘이나 소바 같은 면을 후루룩 소리 내며 먹는 사람이 많고, 일반적으로 실례로 여겨지지 않습니다. 다만 소리를 내지 않아도 괜찮습니다. 편한 방법으로 드세요.",
+        "zh-TW": "在日本，很多人吃拉麵或蕎麥麵時會吸著吃並發出聲音，一般不被視為失禮。不過不發出聲音也沒關係，用自己方便的方式吃就好。",
+        "en": "In Japan many people slurp noodles such as ramen and soba, and it is generally not considered rude. You don't have to slurp, though. Eat in whatever way is comfortable for you."
+      },
+      "aiHint": "Slurping noodles, eating ramen or soba noisily, is noise rude",
+      "keywords": {
+        "ja": ["すする", "音", "ラーメン", "そば", "麺"],
+        "ko": ["후루룩", "소리", "라멘", "소바", "면"],
+        "zh-TW": ["吸麵", "聲音", "拉麵", "蕎麥", "麵"],
+        "en": ["slurp", "noise", "sound", "ramen", "noodle", "soba"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "during-chopsticks",
+      "category": "restaurant",
+      "scene": "during",
+      "storeSpecific": false,
+      "title": {
+        "ja": "箸の使い方で気をつけることは？",
+        "ko": "젓가락 사용 시 주의할 점은?",
+        "zh-TW": "使用筷子要注意什麼？",
+        "en": "What should I know about using chopsticks?"
+      },
+      "body": {
+        "ja": "ご飯に箸を突き立てる、箸から箸へ食べ物を渡す、といった使い方は避けられています。大皿の料理に取り箸が添えられている場合は、それを使ってください。箸が使いにくいときは、スプーンやフォークがあるかスタッフに聞いてみてください。",
+        "ko": "밥에 젓가락을 꽂아 세우거나, 젓가락에서 젓가락으로 음식을 건네는 것은 피하는 편입니다. 큰 접시 요리에 덜어 먹는 젓가락이 있으면 그것을 사용해 주세요. 젓가락이 불편하면 숟가락이나 포크가 있는지 직원에게 물어보세요.",
+        "zh-TW": "把筷子直插在飯上、用筷子互相傳遞食物，都是應避免的用法。大盤料理附有公筷時，請使用公筷。不方便用筷子時，可以問店員是否有湯匙或叉子。",
+        "en": "Avoid sticking chopsticks upright in rice and passing food from chopsticks to chopsticks. If a shared dish comes with serving chopsticks, use those. If chopsticks are difficult, ask the staff whether they have a spoon or fork."
+      },
+      "staffPhrase": {
+        "ja": "スプーンかフォークはありますか？",
+        "ko": "숟가락이나 포크가 있나요?",
+        "zh-TW": "請問有湯匙或叉子嗎？",
+        "en": "Do you have a spoon or a fork?"
+      },
+      "aiHint": "Chopstick manners, sticking chopsticks in rice, passing food, serving chopsticks, asking for fork or spoon",
+      "keywords": {
+        "ja": ["箸", "はし", "取り箸", "フォーク", "スプーン"],
+        "ko": ["젓가락", "포크", "숟가락"],
+        "zh-TW": ["筷子", "公筷", "叉子", "湯匙"],
+        "en": ["chopstick", "fork", "spoon", "cutlery"]
+      },
+      "sourceIds": ["jnto-etiquette"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "during-oshibori",
+      "category": "restaurant",
+      "scene": "during",
+      "storeSpecific": false,
+      "title": {
+        "ja": "おしぼり（濡れタオル）は何に使う？",
+        "ko": "오시보리(물수건)는 어디에 쓰나요?",
+        "zh-TW": "濕毛巾（おしぼり）是用來做什麼的？",
+        "en": "What is the wet towel (oshibori) for?"
+      },
+      "body": {
+        "ja": "席で渡されるおしぼりは、食事の前に手を拭くためのものです。顔を拭くのは行儀が悪いと受け取られることがあります。使った後はたたんで脇に置いてください。",
+        "ko": "자리에서 받는 오시보리(물수건)는 식사 전에 손을 닦기 위한 것입니다. 얼굴을 닦으면 예의 없다고 여겨질 수 있습니다. 사용한 후에는 접어서 옆에 두세요.",
+        "zh-TW": "入座時拿到的濕毛巾是用來在用餐前擦手的。用來擦臉可能會被認為不禮貌。用完後請摺好放在一旁。",
+        "en": "The wet towel you receive at your seat is for wiping your hands before eating. Wiping your face with it may be seen as poor manners. After using it, fold it and set it aside."
+      },
+      "aiHint": "Oshibori wet towel given at the table, what it is for, wiping hands or face",
+      "keywords": {
+        "ja": ["おしぼり", "タオル", "手を拭く"],
+        "ko": ["물수건", "오시보리", "수건"],
+        "zh-TW": ["濕毛巾", "毛巾", "擦手"],
+        "en": ["towel", "oshibori", "wet towel", "napkin"]
+      },
+      "sourceIds": ["jnto-etiquette"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "during-photos",
+      "category": "restaurant",
+      "scene": "during",
+      "storeSpecific": true,
+      "title": {
+        "ja": "料理や店内の写真を撮ってもいい？",
+        "ko": "음식이나 가게 안 사진을 찍어도 되나요?",
+        "zh-TW": "可以拍料理或店內的照片嗎？",
+        "en": "Can I take photos of the food or inside the restaurant?"
+      },
+      "body": {
+        "ja": "料理の撮影ができる店は多いですが、撮影禁止の店もあります。ほかのお客さんやスタッフが写らないよう配慮してください。店内の撮影や動画撮影をしたい場合は、スタッフに確認してください。",
+        "ko": "음식 촬영이 가능한 가게가 많지만 촬영 금지인 가게도 있습니다. 다른 손님이나 직원이 찍히지 않도록 배려해 주세요. 가게 안이나 동영상을 촬영하고 싶다면 직원에게 확인해 주세요.",
+        "zh-TW": "很多店可以拍攝料理，但也有禁止拍照的店。請注意不要拍到其他客人或店員。想拍店內或錄影時，請先詢問店員。",
+        "en": "Many restaurants allow photos of your food, but some do not. Be careful not to capture other customers or staff. If you want to photograph the interior or take videos, ask the staff first."
+      },
+      "staffPhrase": {
+        "ja": "写真を撮ってもいいですか？",
+        "ko": "사진 찍어도 되나요?",
+        "zh-TW": "可以拍照嗎？",
+        "en": "May I take a photo?"
+      },
+      "aiHint": "Taking photos or videos of food, interior, other customers, filming in restaurant",
+      "keywords": {
+        "ja": ["写真", "撮影", "動画", "撮る"],
+        "ko": ["사진", "촬영", "동영상", "찍"],
+        "zh-TW": ["拍照", "照片", "拍攝", "錄影"],
+        "en": ["photo", "picture", "camera", "video", "film"]
+      },
+      "sourceIds": ["jta-manner-video", "jta-travel-etiquette"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "during-time-limit",
+      "category": "restaurant",
+      "scene": "during",
+      "storeSpecific": true,
+      "title": {
+        "ja": "どのくらい席にいていい？時間制限はある？",
+        "ko": "얼마나 오래 앉아 있어도 되나요? 시간 제한이 있나요?",
+        "zh-TW": "可以坐多久？有時間限制嗎？",
+        "en": "How long can I stay? Is there a time limit?"
+      },
+      "body": {
+        "ja": "飲み放題や食べ放題などで、利用時間が決まっている店があります。混雑時は、食べ終わったら席を空けるよう求められることもあります。時間のルールは店ごとに異なるため、メニューやスタッフに確認してください。",
+        "ko": "음료 무제한이나 뷔페 등으로 이용 시간이 정해진 가게가 있습니다. 붐빌 때는 다 먹으면 자리를 비워 달라고 요청받을 수도 있습니다. 시간 규칙은 가게마다 다르므로 메뉴나 직원에게 확인해 주세요.",
+        "zh-TW": "有些店因喝到飽、吃到飽等方案而設有用餐時間限制。客滿時，也可能會被請求用餐後讓出座位。時間規定各店不同，請確認菜單或詢問店員。",
+        "en": "Some restaurants have set time limits, for example with all-you-can-drink or all-you-can-eat plans. When busy, you may be asked to give up your table after you finish eating. Time rules differ by restaurant, so check the menu or ask the staff."
+      },
+      "staffPhrase": {
+        "ja": "時間制限はありますか？",
+        "ko": "시간 제한이 있나요?",
+        "zh-TW": "有用餐時間限制嗎？",
+        "en": "Is there a time limit?"
+      },
+      "aiHint": "Time limit at table, how long can I stay, all-you-can-drink or eat time, staying after eating",
+      "keywords": {
+        "ja": ["時間制", "時間制限", "長居", "飲み放題", "食べ放題"],
+        "ko": ["시간 제한", "오래", "무제한", "뷔페", "몇 시간"],
+        "zh-TW": ["時間限制", "坐多久", "喝到飽", "吃到飽", "限時"],
+        "en": ["time limit", "how long", "stay", "all-you-can", "hours"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "payment-where",
+      "category": "restaurant",
+      "scene": "payment",
+      "storeSpecific": true,
+      "title": {
+        "ja": "会計はどこで、いつするの？",
+        "ko": "계산은 어디서, 언제 하나요?",
+        "zh-TW": "在哪裡、什麼時候結帳？",
+        "en": "Where and when do I pay?"
+      },
+      "body": {
+        "ja": "多くの店では、食事の後にテーブルの伝票を持って入口近くのレジで支払います。席で支払う店や、注文時・食券購入時に先に支払う店もあります。分からないときはスタッフに確認してください。",
+        "ko": "많은 가게에서는 식사 후 테이블의 계산서를 가지고 입구 근처 계산대에서 지불합니다. 자리에서 지불하는 가게나, 주문할 때 또는 식권을 살 때 먼저 지불하는 가게도 있습니다. 모를 때는 직원에게 확인해 주세요.",
+        "zh-TW": "多數店家是在用餐後拿著桌上的帳單到入口附近的收銀台付款。也有在座位結帳，或在點餐、購買餐券時先付款的店。不清楚時請詢問店員。",
+        "en": "At many restaurants you take the bill from your table to the register near the entrance and pay after eating. Some places take payment at the table, and some ask you to pay first when ordering or buying a meal ticket. Ask the staff if you are unsure."
+      },
+      "staffPhrase": {
+        "ja": "お会計をお願いします。",
+        "ko": "계산 부탁드립니다.",
+        "zh-TW": "麻煩結帳。",
+        "en": "Could I have the bill, please?"
+      },
+      "aiHint": "Where and when to pay the bill, register at entrance, paying at table, pay first",
+      "keywords": {
+        "ja": ["会計", "支払い", "レジ", "伝票", "お勘定"],
+        "ko": ["계산", "지불", "계산대", "영수증", "결제 위치"],
+        "zh-TW": ["結帳", "付款", "收銀台", "帳單", "買單"],
+        "en": ["pay", "bill", "check", "register", "cashier"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    },
+    {
+      "id": "payment-methods",
+      "category": "restaurant",
+      "scene": "payment",
+      "storeSpecific": true,
+      "title": {
+        "ja": "クレジットカードや電子決済は使える？",
+        "ko": "신용카드나 간편결제를 쓸 수 있나요?",
+        "zh-TW": "可以用信用卡或電子支付嗎？",
+        "en": "Can I pay by card or mobile payment?"
+      },
+      "body": {
+        "ja": "カードや電子決済が使える店が増えていますが、現金のみの店もあります。使える支払い方法は、入口やレジの表示で確認するか、注文前にスタッフに聞いてください。現金を少し持っておくと安心です。",
+        "ko": "카드나 간편결제가 가능한 가게가 늘고 있지만, 현금만 받는 가게도 있습니다. 사용 가능한 결제 수단은 입구나 계산대의 안내를 확인하거나 주문 전에 직원에게 물어보세요. 현금을 조금 가지고 있으면 안심입니다.",
+        "zh-TW": "可以刷卡或使用電子支付的店越來越多，但也有只收現金的店。可用的付款方式請確認入口或收銀台的標示，或在點餐前詢問店員。身上帶點現金會比較安心。",
+        "en": "More and more restaurants accept cards and mobile payments, but some take cash only. Check the signs at the entrance or register, or ask the staff before ordering. It is a good idea to carry some cash."
+      },
+      "staffPhrase": {
+        "ja": "カードは使えますか？",
+        "ko": "카드 되나요?",
+        "zh-TW": "可以刷卡嗎？",
+        "en": "Do you accept cards?"
+      },
+      "aiHint": "Payment methods: credit card, cash only, mobile or QR payment, IC card",
+      "keywords": {
+        "ja": ["カード", "クレジット", "現金", "電子決済", "QR決済", "キャッシュレス"],
+        "ko": ["카드", "신용카드", "현금", "간편결제", "페이"],
+        "zh-TW": ["刷卡", "信用卡", "現金", "電子支付", "行動支付"],
+        "en": ["card", "credit", "cash", "mobile payment", "apple pay", "qr payment"]
+      },
+      "sourceIds": ["jnto-etiquette"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "payment-tipping",
+      "category": "restaurant",
+      "scene": "payment",
+      "storeSpecific": false,
+      "title": {
+        "ja": "チップは必要？",
+        "ko": "팁을 줘야 하나요?",
+        "zh-TW": "需要給小費嗎？",
+        "en": "Do I need to tip?"
+      },
+      "body": {
+        "ja": "日本の飲食店ではチップの習慣は一般的ではなく、渡すとスタッフが戸惑うことがあります。感謝を伝えたいときは「ごちそうさまでした」「ありがとうございました」と言うのがおすすめです。",
+        "ko": "일본 음식점에서는 팁 문화가 일반적이지 않으며, 팁을 주면 직원이 당황할 수 있습니다. 감사를 전하고 싶다면 \"고치소사마데시타(잘 먹었습니다)\"나 \"아리가토고자이마시타(감사합니다)\"라고 말해 보세요.",
+        "zh-TW": "日本餐廳一般沒有給小費的習慣，給了可能會讓店員困惑。想表達感謝時，建議說「ごちそうさまでした（謝謝招待）」或「ありがとうございました（謝謝）」。",
+        "en": "Tipping is not customary at restaurants in Japan and may confuse the staff. To show thanks, try saying \"gochisousama deshita\" (thank you for the meal) or \"arigatou gozaimashita\" (thank you)."
+      },
+      "staffPhrase": {
+        "ja": "ごちそうさまでした。",
+        "ko": "잘 먹었습니다.",
+        "zh-TW": "謝謝招待，很好吃。",
+        "en": "Thank you for the meal."
+      },
+      "aiHint": "Tipping, gratuity, should I leave a tip, how to say thanks",
+      "keywords": {
+        "ja": ["チップ", "心付け", "お礼"],
+        "ko": ["팁", "봉사료 따로"],
+        "zh-TW": ["小費", "給小費"],
+        "en": ["tip", "tipping", "gratuity"]
+      },
+      "sourceIds": ["jnto-etiquette"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "payment-extra-charges",
+      "category": "restaurant",
+      "scene": "payment",
+      "storeSpecific": true,
+      "title": {
+        "ja": "席料やサービス料がかかるのはなぜ？",
+        "ko": "자릿세나 서비스료가 붙는 이유는?",
+        "zh-TW": "為什麼要收座位費或服務費？",
+        "en": "Why is there a table charge or service charge?"
+      },
+      "body": {
+        "ja": "店によっては、席料（チャージ）、お通し代、サービス料、深夜料金などが料理代とは別にかかります。有無や金額は店舗ごとに異なります。メニューや店内の表示を確認し、分からなければ注文前にスタッフに聞いてください。",
+        "ko": "가게에 따라 자릿세(차지), 오토시 요금, 서비스료, 심야 요금 등이 음식값과 별도로 붙습니다. 유무와 금액은 가게마다 다릅니다. 메뉴나 가게 안 안내를 확인하고, 모르겠으면 주문 전에 직원에게 물어보세요.",
+        "zh-TW": "有些店會在餐費之外另收座位費、お通し費、服務費、深夜加成等。有無及金額各店不同。請確認菜單或店內告示，不清楚時請在點餐前詢問店員。",
+        "en": "Depending on the restaurant, a table charge, otoshi fee, service charge, or late-night fee may be added on top of the food. Whether they apply and how much they are differs by restaurant. Check the menu or signs, and ask the staff before ordering if anything is unclear."
+      },
+      "staffPhrase": {
+        "ja": "席料やサービス料はありますか？",
+        "ko": "자릿세나 서비스료가 있나요?",
+        "zh-TW": "請問有座位費或服務費嗎？",
+        "en": "Is there a table charge or service charge?"
+      },
+      "aiHint": "Unexpected extra charges on the bill: table charge, cover charge, service charge, late-night fee, bill higher than menu",
+      "keywords": {
+        "ja": ["席料", "チャージ", "サービス料", "深夜料金", "追加料金", "高い"],
+        "ko": ["자릿세", "차지", "서비스료", "추가 요금", "심야"],
+        "zh-TW": ["座位費", "服務費", "額外", "加收", "深夜"],
+        "en": ["charge", "cover", "service charge", "extra", "fee", "expensive"]
+      },
+      "sourceIds": ["jnto-etiquette", "hokkaido-manual"],
+      "review": { "status": "draft", "updatedAt": "2026-12-03" }
+    },
+    {
+      "id": "payment-split-bill",
+      "category": "restaurant",
+      "scene": "payment",
+      "storeSpecific": true,
+      "title": {
+        "ja": "別々に支払える？（割り勘）",
+        "ko": "따로 계산할 수 있나요? (더치페이)",
+        "zh-TW": "可以分開結帳嗎？",
+        "en": "Can we pay separately?"
+      },
+      "body": {
+        "ja": "別々の会計に対応している店もありますが、特に混雑時は、まとめて1回で支払うよう求められることがあります。別々に払いたい場合は、会計の前にスタッフに確認してください。",
+        "ko": "따로 계산을 해 주는 가게도 있지만, 특히 붐빌 때는 한 번에 모아서 계산해 달라고 요청받을 수 있습니다. 따로 내고 싶다면 계산하기 전에 직원에게 확인해 주세요.",
+        "zh-TW": "有些店可以分開結帳，但尤其在客滿時，可能會被要求一次付清。想分開付款時，請在結帳前詢問店員。",
+        "en": "Some restaurants accept separate payments, but especially when busy you may be asked to pay together in one transaction. If you want to pay separately, ask the staff before paying."
+      },
+      "staffPhrase": {
+        "ja": "別々に支払えますか？",
+        "ko": "따로 계산할 수 있나요?",
+        "zh-TW": "可以分開付嗎？",
+        "en": "Can we pay separately?"
+      },
+      "aiHint": "Splitting the bill, paying separately, separate checks",
+      "keywords": {
+        "ja": ["別々", "割り勘", "個別会計", "分けて払う"],
+        "ko": ["따로", "더치페이", "나눠서", "각자"],
+        "zh-TW": ["分開", "各付各", "AA", "分帳"],
+        "en": ["separately", "split", "separate check", "each"]
+      },
+      "sourceIds": [],
+      "review": { "status": "draft", "updatedAt": "2026-12-03", "note": "出典確認中" }
+    }
+  ]
+}
